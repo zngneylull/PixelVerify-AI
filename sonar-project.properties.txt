@@ -1,0 +1,7 @@
+sonar.host.url=http://127.0.0.1:9000
+sonar.token=sqp_e3b4a09907fc5825fe5a1cfaa757bd4a809be686
+sonar.projectKey=PixelVerify-AI-v2
+sonar.projectName=PixelVerify-AI-v2
+sonar.sources=.
+sonar.language=py
+sonar.sourceEncoding=UTF-8
